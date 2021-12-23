@@ -1,0 +1,1 @@
+Copyright (c) 2019 - 2022 by [SageSphinx63920](https://sagesphinx63920.dev) and [zVerion](https://github.com/zverion) to present. All rights reserved
